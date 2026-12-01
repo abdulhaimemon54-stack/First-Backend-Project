@@ -1,0 +1,11 @@
+{
+  "name": "backend-class-1",
+  "version": "1.0.0",
+  "description": "",
+  "author": "Abdulhai",
+  "type": "commonjs",
+  "main": "Script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
